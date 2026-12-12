@@ -1,0 +1,4 @@
+tenserflow
+opencv-python
+numpy
+pillow
