@@ -80,7 +80,7 @@ Follow these steps to run the project locally.
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/Emojify.git
+git clone https://github.com/Jeet027/Emojify.git
 ```
 
 ### 2. Navigate to the Project Directory

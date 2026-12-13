@@ -1,3 +1,19 @@
-data/
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+emojify_env/
+
+# macOS files
 .DS_Store
-_pycache_/
+
+# IDE settings
+.vscode/
+
+# Salesforce temporary files
+.sf/
+
+# Dataset
+data/

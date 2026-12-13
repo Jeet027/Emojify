@@ -1,4 +1,4 @@
-tenserflow
+tensorflow
 opencv-python
 numpy
-pillow
+Pillow

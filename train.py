@@ -60,4 +60,4 @@ face_model_info = face_model.fit(
 
 # 4. Save the trained weights
 face_model.save_weights('recognition_model.weights.h5')
-print("Training complete! Saved weights to recognition_model.h5")
+print("Training complete! Saved weights to recognition_model.weights.h5")
